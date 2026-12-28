@@ -7,6 +7,7 @@ class PYCODESTYLE(PythonLinter):
     multiline = True
     defaults = {
         'selector': 'source.python',
+        'env': {'PYTHONUTF8': '1'},
         '--select=,': '',
         '--ignore=,': '',
         '--max-line-length=': None
